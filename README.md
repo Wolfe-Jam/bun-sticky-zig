@@ -157,16 +157,16 @@ Score = Filled Slots / Applicable Slots × 100
 
 ## Tiers
 
-| Score | Tier | |
-|-------|------|---|
-| 100% | Trophy | ✪ |
-| 99%+ | Gold | ★ |
-| 95%+ | Silver | ◆ |
-| 85%+ | Bronze | ◇ Production ready |
-| 70%+ | Green | ● |
-| 55%+ | Yellow | ● |
-| 1%+ | Red | ○ |
-| 0% | White | ♡ |
+| Score | Tier | | Status |
+|-------|------|---|--------|
+| 100% | Trophy | ✪ | AI never has to guess |
+| 99% | Gold | ★ | One step from Trophy |
+| 95–98% | Silver | ◆ | Close; AI guesses on a little |
+| 85–94% | Bronze | ◇ | On the ladder; AI still guesses |
+| 70–84% | Green | ● | Halfway; AI guesses often |
+| 55–69% | Yellow | ● | AI flipping coins |
+| 1–54% | Red | ○ | AI working blind |
+| 0% | White | ♡ | No context at all |
 
 ✪ is the work-surface proof seal for 100% (CLI, code, docs); 🏆 is reserved for social surfaces. **Big Orange 🍊** is the honor above Trophy — multi-criteria, AI/human-awarded, never calculated from a single score, never "above 100%."
 
