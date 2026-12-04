@@ -49,16 +49,16 @@ Run `faf-cli score` for the authoritative number.
 
 ## Tier System
 
-| Score | Tier | Symbol | Notes |
-|-------|------|--------|-------|
-| 100% | Trophy | ✪ | Work-surface proof seal (not 🏆 — that's social-only) |
-| 99%+ | Gold | ★ | |
-| 95%+ | Silver | ◆ | |
-| 85%+ | Bronze | ◇ | Production ready |
-| 70%+ | Green | ● | |
-| 55%+ | Yellow | ● | |
-| 1%+ | Red | ○ | |
-| 0% | White | ♡ | Empty |
+| Score | Tier | Symbol | Status |
+|-------|------|--------|--------|
+| 100% | Trophy | ✪ | AI never has to guess. Work-surface proof seal (not 🏆 — that's social-only) |
+| 99% | Gold | ★ | One step from Trophy |
+| 95–98% | Silver | ◆ | Close; AI guesses on a little |
+| 85–94% | Bronze | ◇ | On the ladder; AI still guesses |
+| 70–84% | Green | ● | Halfway; AI guesses often |
+| 55–69% | Yellow | ● | AI flipping coins |
+| 1–54% | Red | ○ | AI working blind |
+| 0% | White | ♡ | No context at all |
 
 **Big Orange 🍊** is the honor above Trophy — multi-criteria, AI/human-awarded,
 never calculated from a single score, never described as "above 100%."
